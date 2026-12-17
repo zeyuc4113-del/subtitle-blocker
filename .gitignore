@@ -1,0 +1,7 @@
+# 运行/测试产物
+dist/*.ini
+dist/*.old.exe
+dist/*.png
+dist/*.txt
+probe/
+crash.txt
